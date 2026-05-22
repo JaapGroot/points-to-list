@@ -1,0 +1,5320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>bomen_export</name>
+    <Style id="icon-1899-0288D1-labelson">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0493.bm4<br>naam: 1<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1980<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 50<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0493.bm4</value>
+        </Data>
+        <Data name="naam">
+          <value>1.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1980.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.701888,52.835666,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0253.bm16<br>naam: 2<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2010<br>BOOMSORTIMENT: Prunus padus<br>HOOGTE: <6 m.<br>DIAMETER: 10<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0253.bm16</value>
+        </Data>
+        <Data name="naam">
+          <value>2.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2010.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Prunus padus</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>10.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.76649,52.801447,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0253.bm17<br>naam: 3<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2010<br>BOOMSORTIMENT: Prunus padus<br>HOOGTE: <6 m.<br>DIAMETER: 10<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0253.bm17</value>
+        </Data>
+        <Data name="naam">
+          <value>3.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2010.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Prunus padus</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>10.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.766614,52.801495,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0493.bm16<br>naam: 4<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1980<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 50<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0493.bm16</value>
+        </Data>
+        <Data name="naam">
+          <value>4.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1980.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.702055,52.835634,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0735.bm52<br>naam: 5<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1980<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 50<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0735.bm52</value>
+        </Data>
+        <Data name="naam">
+          <value>5.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1980.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.702473,52.83583,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0493.bm18<br>naam: 6<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1978<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 50<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0493.bm18</value>
+        </Data>
+        <Data name="naam">
+          <value>6.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1978.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.702113,52.835727,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0253.bm41<br>naam: 7<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 2011<br>BOOMSORTIMENT: Salix alba 'Chermesina'<br>HOOGTE: <6 m.<br>DIAMETER: 15<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0253.bm41</value>
+        </Data>
+        <Data name="naam">
+          <value>7.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2011.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Salix alba 'Chermesina']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>15.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.767535,52.801466,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0445.bm8<br>naam: 8<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 2013<br>BOOMSORTIMENT: Elaeagnus angustifolia<br>HOOGTE: <6 m.<br>DIAMETER: 15<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0445.bm8</value>
+        </Data>
+        <Data name="naam">
+          <value>8.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2013.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Elaeagnus angustifolia</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>15.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.810035,52.832071,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0223.bm11<br>naam: 9<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1994<br>BOOMSORTIMENT: Crataegus lavallei<br>HOOGTE: <6 m.<br>DIAMETER: 25<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0223.bm11</value>
+        </Data>
+        <Data name="naam">
+          <value>9.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1994.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Crataegus lavallei</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>25.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.663659,52.765143,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0015.bm2<br>naam: 10<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1970<br>BOOMSORTIMENT: Ulmus hollandica 'Commelin'<br>HOOGTE: 12-15 m.<br>DIAMETER: 60<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0015.bm2</value>
+        </Data>
+        <Data name="naam">
+          <value>10.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1970.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus hollandica 'Commelin']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>60.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.798669,52.732401,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0261.bm67<br>naam: 11<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1970<br>BOOMSORTIMENT: Ulmus hollandica 'Columella'<br>HOOGTE: 12-15 m.<br>DIAMETER: 80<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0261.bm67</value>
+        </Data>
+        <Data name="naam">
+          <value>11.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1970.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus hollandica 'Columella']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>80.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.828704,52.719667,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0376.bm137<br>naam: 12<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Fraxinus excelsior<br>HOOGTE: 12-15 m.<br>DIAMETER: 55<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0376.bm137</value>
+        </Data>
+        <Data name="naam">
+          <value>12.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Fraxinus excelsior</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>55.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.838273,52.735279,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0015.bm61<br>naam: 13<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1970<br>BOOMSORTIMENT: Ulmus hollandica 'Commelin'<br>HOOGTE: 12-15 m.<br>DIAMETER: 50<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0015.bm61</value>
+        </Data>
+        <Data name="naam">
+          <value>13.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1970.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus hollandica 'Commelin']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.801919,52.722901,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0323.bm18<br>naam: 14<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1965<br>BOOMSORTIMENT: Ulmus hollandica 'Columella'<br>HOOGTE: 6-9 m.<br>DIAMETER: 70<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0323.bm18</value>
+        </Data>
+        <Data name="naam">
+          <value>14.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1965.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus hollandica 'Columella']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>70.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.803413,52.716155,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0015.bm93<br>naam: 15<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1980<br>BOOMSORTIMENT: Ulmus hollandica 'Commelin'<br>HOOGTE: 12-15 m.<br>DIAMETER: 30<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0015.bm93</value>
+        </Data>
+        <Data name="naam">
+          <value>15.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1980.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus hollandica 'Commelin']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.800067,52.727621,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0015.bm94<br>naam: 16<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1970<br>BOOMSORTIMENT: Ulmus hollandica 'Commelin'<br>HOOGTE: 12-15 m.<br>DIAMETER: 50<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0015.bm94</value>
+        </Data>
+        <Data name="naam">
+          <value>16.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1970.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus hollandica 'Commelin']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.800094,52.72756,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0657.bm4<br>naam: 17<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1987<br>BOOMSORTIMENT: Metasequoia glyptostroboides<br>HOOGTE: 15-18 m.<br>DIAMETER: 65<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0657.bm4</value>
+        </Data>
+        <Data name="naam">
+          <value>17.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1987.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Metasequoia glyptostroboides</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>15-18 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>65.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.7514,52.737247,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0239.bm1<br>naam: 18<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1989<br>BOOMSORTIMENT: Salix alba<br>HOOGTE: > 24 m.<br>DIAMETER: 100<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0239.bm1</value>
+        </Data>
+        <Data name="naam">
+          <value>18.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1989.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Salix alba</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[> 24 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>100.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.754653,52.732371,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0239.bm4<br>naam: 19<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1989<br>BOOMSORTIMENT: Salix alba<br>HOOGTE: 18-24 m.<br>DIAMETER: 80<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0239.bm4</value>
+        </Data>
+        <Data name="naam">
+          <value>19.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1989.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Salix alba</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>80.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.754461,52.732763,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0616.bm14<br>naam: 20<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 1985<br>BOOMSORTIMENT: Ulmus hollandica<br>HOOGTE: <6 m.<br>DIAMETER: 20<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0616.bm14</value>
+        </Data>
+        <Data name="naam">
+          <value>20.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1985.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Ulmus hollandica</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>20.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.710888,52.725203,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0451.bm11<br>naam: 21<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1989<br>BOOMSORTIMENT: Salix alba<br>HOOGTE: 18-24 m.<br>DIAMETER: 80<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0451.bm11</value>
+        </Data>
+        <Data name="naam">
+          <value>21.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1989.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Salix alba</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>80.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.742889,52.724527,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0366.bm80<br>naam: 22<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1976<br>BOOMSORTIMENT: Ulmus glabra 'Exoniensis'<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0366.bm80</value>
+        </Data>
+        <Data name="naam">
+          <value>22.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1976.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus glabra 'Exoniensis']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.776269,52.784729,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0642.bm16<br>naam: 23<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1989<br>BOOMSORTIMENT: Platanus x hispanica<br>HOOGTE: 15-18 m.<br>DIAMETER: 60<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0642.bm16</value>
+        </Data>
+        <Data name="naam">
+          <value>23.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1989.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Platanus x hispanica</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>15-18 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>60.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.790079,52.784128,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0451.bm18<br>naam: 24<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1995<br>BOOMSORTIMENT: Betula pendula<br>HOOGTE: 6-9 m.<br>DIAMETER: 20<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0451.bm18</value>
+        </Data>
+        <Data name="naam">
+          <value>24.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1995.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Betula pendula</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>20.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.742975,52.724049,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm1<br>naam: 25<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1985<br>BOOMSORTIMENT: Prunus serrulata 'Kanzan'<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm1</value>
+        </Data>
+        <Data name="naam">
+          <value>25.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1985.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Prunus serrulata 'Kanzan']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.792138,52.793921,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm2<br>naam: 26<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm2</value>
+        </Data>
+        <Data name="naam">
+          <value>26.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.79248,52.793987,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0424.bm2<br>naam: 27<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0424.bm2</value>
+        </Data>
+        <Data name="naam">
+          <value>27.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.741939,52.726253,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0642.bm25<br>naam: 28<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1987<br>BOOMSORTIMENT: Ulmus glabra 'Exoniensis'<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0642.bm25</value>
+        </Data>
+        <Data name="naam">
+          <value>28.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1987.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus glabra 'Exoniensis']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.786888,52.78579,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm3<br>naam: 29<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm3</value>
+        </Data>
+        <Data name="naam">
+          <value>29.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.792921,52.794073,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0692.bm12<br>naam: 30<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2005<br>BOOMSORTIMENT: Alnus glutinosa<br>HOOGTE: 6-9 m.<br>DIAMETER: 15<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0692.bm12</value>
+        </Data>
+        <Data name="naam">
+          <value>30.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2005.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Alnus glutinosa</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>15.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.778976,52.781821,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0191.bm41<br>naam: 31<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1990<br>BOOMSORTIMENT: Prunus avium 'Plena'<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0191.bm41</value>
+        </Data>
+        <Data name="naam">
+          <value>31.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1990.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Prunus avium 'Plena']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.798171,52.77714,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm4<br>naam: 32<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 2004<br>BOOMSORTIMENT: Robinia pseudoacacia 'Umbraculifera'<br>HOOGTE: <6 m.<br>DIAMETER: 5<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm4</value>
+        </Data>
+        <Data name="naam">
+          <value>32.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2004.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Robinia pseudoacacia 'Umbraculifera']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>5.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.788998,52.793489,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm5<br>naam: 33<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 2004<br>BOOMSORTIMENT: Robinia pseudoacacia 'Umbraculifera'<br>HOOGTE: <6 m.<br>DIAMETER: 10<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm5</value>
+        </Data>
+        <Data name="naam">
+          <value>33.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2004.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Robinia pseudoacacia 'Umbraculifera']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>10.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.788879,52.793466,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0404.bm8<br>naam: 34<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1983<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 70<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0404.bm8</value>
+        </Data>
+        <Data name="naam">
+          <value>34.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1983.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>70.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807212,52.792045,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0404.bm9<br>naam: 35<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1983<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 70<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0404.bm9</value>
+        </Data>
+        <Data name="naam">
+          <value>35.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1983.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>70.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807388,52.79211,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0404.bm10<br>naam: 36<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 2004<br>BOOMSORTIMENT: Robinia pseudoacacia 'Umbraculifera'<br>HOOGTE: <6 m.<br>DIAMETER: 10<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0404.bm10</value>
+        </Data>
+        <Data name="naam">
+          <value>36.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2004.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Robinia pseudoacacia 'Umbraculifera']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>10.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807992,52.792242,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm7<br>naam: 37<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1979<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 80<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm7</value>
+        </Data>
+        <Data name="naam">
+          <value>37.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1979.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>80.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.789535,52.793415,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm8<br>naam: 38<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1979<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 70<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm8</value>
+        </Data>
+        <Data name="naam">
+          <value>38.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1979.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>70.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.78987,52.79348,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm9<br>naam: 39<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1979<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm9</value>
+        </Data>
+        <Data name="naam">
+          <value>39.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1979.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.79009,52.793523,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0222.bm39<br>naam: 40<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1983<br>BOOMSORTIMENT: Tilia cordata<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0222.bm39</value>
+        </Data>
+        <Data name="naam">
+          <value>40.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1983.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Tilia cordata</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.790619,52.797464,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm10<br>naam: 41<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm10</value>
+        </Data>
+        <Data name="naam">
+          <value>41.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.791,52.7937,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm11<br>naam: 42<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm11</value>
+        </Data>
+        <Data name="naam">
+          <value>42.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.791225,52.793743,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm12<br>naam: 43<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm12</value>
+        </Data>
+        <Data name="naam">
+          <value>43.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.791342,52.793767,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm13<br>naam: 44<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm13</value>
+        </Data>
+        <Data name="naam">
+          <value>44.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.791451,52.793788,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0404.bm13<br>naam: 45<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 2004<br>BOOMSORTIMENT: Robinia pseudoacacia 'Umbraculifera'<br>HOOGTE: <6 m.<br>DIAMETER: 10<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0404.bm13</value>
+        </Data>
+        <Data name="naam">
+          <value>45.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2004.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Robinia pseudoacacia 'Umbraculifera']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>10.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.808384,52.792367,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0780.bm17<br>naam: 46<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2010<br>BOOMSORTIMENT: Salix alba 'Chermesina'<br>HOOGTE: 6-9 m.<br>DIAMETER: 25<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0780.bm17</value>
+        </Data>
+        <Data name="naam">
+          <value>46.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2010.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Salix alba 'Chermesina']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>25.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.796254,52.783867,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0841.bm36<br>naam: 47<br>BEHEERGROEP: Niet vrijuitgaande boom in verharding<br>AANLEGJAAR: 1998<br>BOOMSORTIMENT: Quercus cerris<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Verharding]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0841.bm36</value>
+        </Data>
+        <Data name="naam">
+          <value>47.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in verharding</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1998.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Quercus cerris</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Verharding</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.813105,52.784131,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0680.bm131<br>naam: 48<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 2004<br>BOOMSORTIMENT: Robinia pseudoacacia 'Umbraculifera'<br>HOOGTE: <6 m.<br>DIAMETER: 15<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0680.bm131</value>
+        </Data>
+        <Data name="naam">
+          <value>48.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2004.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Robinia pseudoacacia 'Umbraculifera']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>15.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.785221,52.781359,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0404.bm15<br>naam: 49<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1981<br>BOOMSORTIMENT: Prunus serrulata 'Kanzan'<br>HOOGTE: <6 m.<br>DIAMETER: 40<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0404.bm15</value>
+        </Data>
+        <Data name="naam">
+          <value>49.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1981.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Prunus serrulata 'Kanzan']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>40.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.80674,52.791689,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0642.bm90<br>naam: 50<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1989<br>BOOMSORTIMENT: Platanus x hispanica<br>HOOGTE: 12-15 m.<br>DIAMETER: 50<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0642.bm90</value>
+        </Data>
+        <Data name="naam">
+          <value>50.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1989.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Platanus x hispanica</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.790082,52.784292,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0202.bm19<br>naam: 51<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Betula utilis 'jacquemontii'<br>HOOGTE: 9-12 m.<br>DIAMETER: 15<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0202.bm19</value>
+        </Data>
+        <Data name="naam">
+          <value>51.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Betula utilis 'jacquemontii']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>9-12 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>15.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.799802,52.797386,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0266.bm38<br>naam: 52<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2019<br>BOOMSORTIMENT: Ulmus 'Columella'<br>HOOGTE: 6-9 m.<br>DIAMETER: 15<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0266.bm38</value>
+        </Data>
+        <Data name="naam">
+          <value>52.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2019.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus 'Columella']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>15.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.800995,52.780768,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0680.bm155<br>naam: 53<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1981<br>BOOMSORTIMENT: Prunus avium 'Plena'<br>HOOGTE: <6 m.<br>DIAMETER: 50<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0680.bm155</value>
+        </Data>
+        <Data name="naam">
+          <value>53.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1981.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Prunus avium 'Plena']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.785012,52.780921,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0492.bm16<br>naam: 54<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1989<br>BOOMSORTIMENT: Ulmus laevis<br>HOOGTE: 12-15 m.<br>DIAMETER: 50<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0492.bm16</value>
+        </Data>
+        <Data name="naam">
+          <value>54.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1989.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Ulmus laevis</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.800321,52.78269,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0608.bm95<br>naam: 55<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1990<br>BOOMSORTIMENT: Crataegus<br>HOOGTE: <6 m.<br>DIAMETER: 30<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0608.bm95</value>
+        </Data>
+        <Data name="naam">
+          <value>55.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1990.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Crataegus</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.742374,52.72534,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0587.bm12<br>naam: 56<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1996<br>BOOMSORTIMENT: Alnus glutinosa<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0587.bm12</value>
+        </Data>
+        <Data name="naam">
+          <value>56.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1996.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Alnus glutinosa</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.80675,52.785666,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0422.bm7<br>naam: 57<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1985<br>BOOMSORTIMENT: Ulmus hollandica<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0422.bm7</value>
+        </Data>
+        <Data name="naam">
+          <value>57.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1985.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Ulmus hollandica</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.714045,52.732196,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0841.bm71<br>naam: 58<br>BEHEERGROEP: Niet vrijuitgaande boom in verharding<br>AANLEGJAAR: 1998<br>BOOMSORTIMENT: Quercus cerris<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Verharding]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0841.bm71</value>
+        </Data>
+        <Data name="naam">
+          <value>58.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in verharding</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1998.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Quercus cerris</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Verharding</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.813107,52.784319,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0637.bm136<br>naam: 59<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2022<br>BOOMSORTIMENT: Ulmus hollandica<br>HOOGTE: <6 m.<br>DIAMETER: 5<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0637.bm136</value>
+        </Data>
+        <Data name="naam">
+          <value>59.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2022.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Ulmus hollandica</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>5.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.723192,52.708291,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0315.bm148<br>naam: 60<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Ulmus hollandica<br>HOOGTE: 18-24 m.<br>DIAMETER: 80<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0315.bm148</value>
+        </Data>
+        <Data name="naam">
+          <value>60.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Ulmus hollandica</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>80.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.728668,52.719457,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0161.bm201<br>naam: 61<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1995<br>BOOMSORTIMENT: Prunus<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0161.bm201</value>
+        </Data>
+        <Data name="naam">
+          <value>61.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1995.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Prunus</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.83229,52.727635,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0657.bm67<br>naam: 62<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1987<br>BOOMSORTIMENT: Metasequoia glyptostroboides<br>HOOGTE: 15-18 m.<br>DIAMETER: 40<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0657.bm67</value>
+        </Data>
+        <Data name="naam">
+          <value>62.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1987.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Metasequoia glyptostroboides</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>15-18 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>40.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.751672,52.737219,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0211.bm51<br>naam: 63<br>BEHEERGROEP: Knotboom<br>AANLEGJAAR: 2017<br>BOOMSORTIMENT: Tilia cordata<br>HOOGTE: <6 m.<br>DIAMETER: 5<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0211.bm51</value>
+        </Data>
+        <Data name="naam">
+          <value>63.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Knotboom</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2017.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Tilia cordata</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>5.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.728248,52.72148,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0592.bm204<br>naam: 64<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Ulmus hollandica<br>HOOGTE: 18-24 m.<br>DIAMETER: 50<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0592.bm204</value>
+        </Data>
+        <Data name="naam">
+          <value>64.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Ulmus hollandica</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>50.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.734674,52.722496,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0665.bm83<br>naam: 65<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1983<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: > 24 m.<br>DIAMETER: 125<br>STANDPLAATS: Bosplantsoen]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0665.bm83</value>
+        </Data>
+        <Data name="naam">
+          <value>65.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1983.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[> 24 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>125.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Bosplantsoen</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.797006,52.796463,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0277.bm59<br>naam: 66<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2014<br>BOOMSORTIMENT: Salix alba<br>HOOGTE: 6-9 m.<br>DIAMETER: 30<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0277.bm59</value>
+        </Data>
+        <Data name="naam">
+          <value>66.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2014.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Salix alba</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>30.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.808556,52.793562,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0202.bm35<br>naam: 67<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2014<br>BOOMSORTIMENT: Betula nigra<br>HOOGTE: <6 m.<br>DIAMETER: 5<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0202.bm35</value>
+        </Data>
+        <Data name="naam">
+          <value>67.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2014.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Betula nigra</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>5.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.800779,52.798006,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0266.bm100<br>naam: 68<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1940<br>BOOMSORTIMENT: Ulmus hollandica<br>HOOGTE: 15-18 m.<br>DIAMETER: 70<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0266.bm100</value>
+        </Data>
+        <Data name="naam">
+          <value>68.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1940.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Ulmus hollandica</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>15-18 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>70.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.804577,52.781116,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0231.bm54<br>naam: 69<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2016<br>BOOMSORTIMENT: Koelreuteria paniculata 'Fastigiata'<br>HOOGTE: <6 m.<br>DIAMETER: 15<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0231.bm54</value>
+        </Data>
+        <Data name="naam">
+          <value>69.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2016.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Koelreuteria paniculata 'Fastigiata']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>15.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.834655,52.725913,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0802.bm213<br>naam: 70<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1990<br>BOOMSORTIMENT: Fraxinus excelsior<br>HOOGTE: 12-15 m.<br>DIAMETER: 35<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0802.bm213</value>
+        </Data>
+        <Data name="naam">
+          <value>70.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1990.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Fraxinus excelsior</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>12-15 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>35.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.830155,52.724657,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0239.bm20<br>naam: 71<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1989<br>BOOMSORTIMENT: Salix alba<br>HOOGTE: 18-24 m.<br>DIAMETER: 70<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0239.bm20</value>
+        </Data>
+        <Data name="naam">
+          <value>71.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1989.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Salix alba</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>70.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.754331,52.732777,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm31<br>naam: 72<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1979<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 80<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm31</value>
+        </Data>
+        <Data name="naam">
+          <value>72.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1979.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>80.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.789648,52.793437,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm32<br>naam: 73<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 70<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm32</value>
+        </Data>
+        <Data name="naam">
+          <value>73.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>70.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.791112,52.793722,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm33<br>naam: 74<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm33</value>
+        </Data>
+        <Data name="naam">
+          <value>74.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.792596,52.79401,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0613.bm34<br>naam: 75<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 1975<br>BOOMSORTIMENT: Populus canadensis 'Robusta'<br>HOOGTE: 18-24 m.<br>DIAMETER: 90<br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0613.bm34</value>
+        </Data>
+        <Data name="naam">
+          <value>75.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>1975.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Robusta']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>18-24 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>90.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.792364,52.793965,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0783.bm39<br>naam: 76<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2021<br>BOOMSORTIMENT: Populus canescens 'De Moffart'<br>HOOGTE: <6 m.<br>DIAMETER: 15<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0783.bm39</value>
+        </Data>
+        <Data name="naam">
+          <value>76.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2021.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canescens 'De Moffart']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>15.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.761571,52.769395,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0261.bm280<br>naam: 77<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2017<br>BOOMSORTIMENT: Ulmus 'Clusius'<br>HOOGTE: <6 m.<br>DIAMETER: 5<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0261.bm280</value>
+        </Data>
+        <Data name="naam">
+          <value>77.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2017.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Ulmus 'Clusius']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>5.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.812718,52.718053,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0015.bm376<br>naam: 78<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2018<br>BOOMSORTIMENT: Populus canadensis 'Hees'<br>HOOGTE: <6 m.<br>DIAMETER: 10<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0015.bm376</value>
+        </Data>
+        <Data name="naam">
+          <value>78.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2018.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Populus canadensis 'Hees']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>10.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.802568,52.721234,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0047.bm32<br>naam: 79<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2020<br>BOOMSORTIMENT: Acer campestre 'Elsrijk'<br>HOOGTE: 6-9 m.<br>DIAMETER: 10<br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0047.bm32</value>
+        </Data>
+        <Data name="naam">
+          <value>79.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2020.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Acer campestre 'Elsrijk']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value>6-9 m.</value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>10.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.80439,52.785332,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0680.bm288<br>naam: 80<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2020<br>BOOMSORTIMENT: Taxodium distichum<br>HOOGTE: <6 m.<br>DIAMETER: 20<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0680.bm288</value>
+        </Data>
+        <Data name="naam">
+          <value>80.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2020.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Taxodium distichum</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>20.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.779752,52.783099,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0472.bm280<br>naam: 81<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2021<br>BOOMSORTIMENT: Castanea sativa<br>HOOGTE: <6 m.<br>DIAMETER: 7<br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0472.bm280</value>
+        </Data>
+        <Data name="naam">
+          <value>81.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2021.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Castanea sativa</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value><![CDATA[<6 m.]]></value>
+        </Data>
+        <Data name="DIAMETER">
+          <value>7.0</value>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.758314,52.737495,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0502.bm121<br>naam: 82<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0502.bm121</value>
+        </Data>
+        <Data name="naam">
+          <value>82.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.792024,52.793609,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm134<br>naam: 83<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm134</value>
+        </Data>
+        <Data name="naam">
+          <value>83.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807829,52.789018,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm135<br>naam: 84<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm135</value>
+        </Data>
+        <Data name="naam">
+          <value>84.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807895,52.788955,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm136<br>naam: 85<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm136</value>
+        </Data>
+        <Data name="naam">
+          <value>85.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.808263,52.788841,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm137<br>naam: 86<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm137</value>
+        </Data>
+        <Data name="naam">
+          <value>86.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.808622,52.788945,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm138<br>naam: 87<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm138</value>
+        </Data>
+        <Data name="naam">
+          <value>87.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.806822,52.78909,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm139<br>naam: 88<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm139</value>
+        </Data>
+        <Data name="naam">
+          <value>88.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807123,52.789139,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm140<br>naam: 89<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm140</value>
+        </Data>
+        <Data name="naam">
+          <value>89.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807418,52.789191,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm141<br>naam: 90<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm141</value>
+        </Data>
+        <Data name="naam">
+          <value>90.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807487,52.788969,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm142<br>naam: 91<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm142</value>
+        </Data>
+        <Data name="naam">
+          <value>91.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807533,52.789041,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm143<br>naam: 92<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm143</value>
+        </Data>
+        <Data name="naam">
+          <value>92.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807622,52.788968,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm144<br>naam: 93<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm144</value>
+        </Data>
+        <Data name="naam">
+          <value>93.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807762,52.789099,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0643.bm84<br>naam: 94<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0643.bm84</value>
+        </Data>
+        <Data name="naam">
+          <value>94.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.807134,52.790042,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0643.bm85<br>naam: 95<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0643.bm85</value>
+        </Data>
+        <Data name="naam">
+          <value>95.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.806501,52.790201,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0643.bm86<br>naam: 96<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0643.bm86</value>
+        </Data>
+        <Data name="naam">
+          <value>96.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.806374,52.790248,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0799.bm1<br>naam: 97<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0799.bm1</value>
+        </Data>
+        <Data name="naam">
+          <value>97.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.805889,52.790558,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0799.bm2<br>naam: 98<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0799.bm2</value>
+        </Data>
+        <Data name="naam">
+          <value>98.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.805604,52.790625,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0733.bm167<br>naam: 99<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0733.bm167</value>
+        </Data>
+        <Data name="naam">
+          <value>99.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.806499,52.793203,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm145<br>naam: 100<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm145</value>
+        </Data>
+        <Data name="naam">
+          <value>100.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.806932,52.789921,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm146<br>naam: 101<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm146</value>
+        </Data>
+        <Data name="naam">
+          <value>101.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.806546,52.789913,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0643.bm87<br>naam: 102<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0643.bm87</value>
+        </Data>
+        <Data name="naam">
+          <value>102.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.806105,52.790061,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm147<br>naam: 103<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm147</value>
+        </Data>
+        <Data name="naam">
+          <value>103.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.812403,52.78784,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm148<br>naam: 104<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm148</value>
+        </Data>
+        <Data name="naam">
+          <value>104.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.812327,52.787854,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm149<br>naam: 105<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm149</value>
+        </Data>
+        <Data name="naam">
+          <value>105.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.812083,52.787843,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm150<br>naam: 106<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm150</value>
+        </Data>
+        <Data name="naam">
+          <value>106.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.812018,52.787826,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0733.bm168<br>naam: 107<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0733.bm168</value>
+        </Data>
+        <Data name="naam">
+          <value>107.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.811993,52.788027,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0525.bm28<br>naam: 108<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0525.bm28</value>
+        </Data>
+        <Data name="naam">
+          <value>108.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.811659,52.787873,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0306.bm151<br>naam: 109<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0306.bm151</value>
+        </Data>
+        <Data name="naam">
+          <value>109.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.808099,52.788871,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0093.bm15<br>naam: 110<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Sorbus aucuparia<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0093.bm15</value>
+        </Data>
+        <Data name="naam">
+          <value>110.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Sorbus aucuparia</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.746901,52.736545,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0093.bm16<br>naam: 111<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Sorbus aucuparia<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0093.bm16</value>
+        </Data>
+        <Data name="naam">
+          <value>111.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Sorbus aucuparia</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.747205,52.736511,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0093.bm19<br>naam: 112<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Acer campestre<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0093.bm19</value>
+        </Data>
+        <Data name="naam">
+          <value>112.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Acer campestre</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.747047,52.736539,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0093.bm20<br>naam: 113<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Alnus cordata<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0093.bm20</value>
+        </Data>
+        <Data name="naam">
+          <value>113.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Alnus cordata</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.747502,52.736475,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0093.bm21<br>naam: 114<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Acer campestre<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0093.bm21</value>
+        </Data>
+        <Data name="naam">
+          <value>114.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Acer campestre</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.747632,52.736472,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0093.bm22<br>naam: 115<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Acer campestre<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Ruw gras]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0093.bm22</value>
+        </Data>
+        <Data name="naam">
+          <value>115.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Acer campestre</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Ruw gras</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.747327,52.736509,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm33<br>naam: 116<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm33</value>
+        </Data>
+        <Data name="naam">
+          <value>116.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.744494,52.724294,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm34<br>naam: 117<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm34</value>
+        </Data>
+        <Data name="naam">
+          <value>117.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.744924,52.724291,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm35<br>naam: 118<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm35</value>
+        </Data>
+        <Data name="naam">
+          <value>118.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.745354,52.724273,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm36<br>naam: 119<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm36</value>
+        </Data>
+        <Data name="naam">
+          <value>119.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.745796,52.724281,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm37<br>naam: 120<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm37</value>
+        </Data>
+        <Data name="naam">
+          <value>120.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.746178,52.724218,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm38<br>naam: 121<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm38</value>
+        </Data>
+        <Data name="naam">
+          <value>121.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.746606,52.724132,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm39<br>naam: 122<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm39</value>
+        </Data>
+        <Data name="naam">
+          <value>122.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.745631,52.724573,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm40<br>naam: 123<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm40</value>
+        </Data>
+        <Data name="naam">
+          <value>123.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.745607,52.724689,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0550.bm41<br>naam: 124<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0550.bm41</value>
+        </Data>
+        <Data name="naam">
+          <value>124.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.745954,52.724542,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0210.bm30<br>naam: 125<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Liquidambar styraciflua<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0210.bm30</value>
+        </Data>
+        <Data name="naam">
+          <value>125.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Liquidambar styraciflua</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.802848,52.783926,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0210.bm31<br>naam: 126<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Liquidambar styraciflua<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Beplanting]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0210.bm31</value>
+        </Data>
+        <Data name="naam">
+          <value>126.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Liquidambar styraciflua</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Beplanting</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.802782,52.783912,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0210.bm32<br>naam: 127<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Prunus avium 'Landscape Bloom'<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0210.bm32</value>
+        </Data>
+        <Data name="naam">
+          <value>127.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Prunus avium 'Landscape Bloom']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.803444,52.784049,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0210.bm33<br>naam: 128<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Alnus glutinosa 'Laciniata'<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0210.bm33</value>
+        </Data>
+        <Data name="naam">
+          <value>128.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Alnus glutinosa 'Laciniata']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.804129,52.784182,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0210.bm34<br>naam: 129<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Alnus glutinosa 'Laciniata'<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0210.bm34</value>
+        </Data>
+        <Data name="naam">
+          <value>129.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Alnus glutinosa 'Laciniata']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.804187,52.784244,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0047.bm33<br>naam: 130<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Quercus robur 'Fastigiate Koster'<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0047.bm33</value>
+        </Data>
+        <Data name="naam">
+          <value>130.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value><![CDATA[Quercus robur 'Fastigiate Koster']]></value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.804539,52.784729,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0630.bm49<br>naam: 131<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0630.bm49</value>
+        </Data>
+        <Data name="naam">
+          <value>131.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.755592,52.73657,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0630.bm50<br>naam: 132<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0630.bm50</value>
+        </Data>
+        <Data name="naam">
+          <value>132.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.755683,52.736724,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0630.bm51<br>naam: 133<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0630.bm51</value>
+        </Data>
+        <Data name="naam">
+          <value>133.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.755516,52.736646,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0630.bm52<br>naam: 134<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0630.bm52</value>
+        </Data>
+        <Data name="naam">
+          <value>134.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.755508,52.736775,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0569.bm118<br>naam: 135<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: <br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: ]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0569.bm118</value>
+        </Data>
+        <Data name="naam">
+          <value>135.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value/>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value/>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.755229,52.735911,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <description><![CDATA[beschrijving: <br>BEHEEROBJE: 0569.bm119<br>naam: 136<br>BEHEERGROEP: Niet vrijuitgaande boom in groen<br>AANLEGJAAR: 2026<br>BOOMSORTIMENT: Quercus robur<br>HOOGTE: <br>DIAMETER: <br>STANDPLAATS: Gazon]]></description>
+      <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+      <ExtendedData>
+        <Data name="beschrijving">
+          <value/>
+        </Data>
+        <Data name="BEHEEROBJE">
+          <value>0569.bm119</value>
+        </Data>
+        <Data name="naam">
+          <value>136.0</value>
+        </Data>
+        <Data name="BEHEERGROEP">
+          <value>Niet vrijuitgaande boom in groen</value>
+        </Data>
+        <Data name="AANLEGJAAR">
+          <value>2026.0</value>
+        </Data>
+        <Data name="BOOMSORTIMENT">
+          <value>Quercus robur</value>
+        </Data>
+        <Data name="HOOGTE">
+          <value/>
+        </Data>
+        <Data name="DIAMETER">
+          <value/>
+        </Data>
+        <Data name="STANDPLAATS">
+          <value>Gazon</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          4.755275,52.738283,0
+        </coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
