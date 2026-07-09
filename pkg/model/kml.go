@@ -29,28 +29,66 @@ type Kml struct {
 }
 
 type Placemark struct {
-	Text         string `xml:",chardata"`
-	Name         string `xml:"name"`
-	Description  string `xml:"description"`
-	StyleUrl     string `xml:"styleUrl"`
-	ExtendedData struct {
-		Text string       `xml:",chardata"`
-		Data []SimpleData `xml:"Data"`
-	} `xml:"ExtendedData"`
-	Point struct {
-		Text        string `xml:",chardata"`
-		Coordinates string `xml:"coordinates"`
-	} `xml:"Point"`
+	Text         string        `xml:",chardata"`
+	Name         string        `xml:"name"`
+	Description  string        `xml:"description"`
+	StyleUrl     string        `xml:"styleUrl"`
+	ExtendedData *ExtendedData `xml:"ExtendedData"`
+	Point        *Point        `xml:"Point"`
+	Polygon      *Polygon      `xml:"Polygon"`
+}
+
+type ExtendedData struct {
+	Text string       `xml:",chardata"`
+	Data []SimpleData `xml:"Data"`
+}
+
+type Point struct {
+	Text        string `xml:",chardata"`
+	Coordinates string `xml:"coordinates"`
+}
+
+type Polygon struct {
+	Text            string          `xml:",chardata"`
+	OuterBoundaryIs OuterBoundaryIs `xml:"outerBoundaryIs"`
+}
+
+type OuterBoundaryIs struct {
+	Text       string     `xml:",chardata"`
+	LinearRing LinearRing `xml:"LinearRing"`
+}
+
+type LinearRing struct {
+	Text        string `xml:",chardata"`
+	Tessellate  string `xml:"tessellate"`
+	Coordinates string `xml:"coordinates"`
 }
 
 type Style struct {
-	Text       string    `xml:",chardata"`
-	ID         string    `xml:"id,attr"`
-	IconStyle  IconStyle `xml:"IconStyle"`
-	LabelStyle struct {
-		Text  string `xml:",chardata"`
-		Scale string `xml:"scale"`
-	} `xml:"LabelStyle"`
+	Text       string      `xml:",chardata"`
+	ID         string      `xml:"id,attr"`
+	IconStyle  *IconStyle  `xml:"IconStyle,omitempty"`
+	LineStyle  *LineStyle  `xml:"LineStyle,omitempty"`
+	PolyStyle  *PolyStyle  `xml:"PolyStyle,omitempty"`
+	LabelStyle *LabelStyle `xml:"LabelStyle,omitempty"`
+}
+
+type LabelStyle struct {
+	Text  string `xml:",chardata"`
+	Scale string `xml:"scale"`
+}
+
+type LineStyle struct {
+	Text  string `xml:",chardata"`
+	Color string `xml:"color"`
+	Width string `xml:"width"`
+}
+
+type PolyStyle struct {
+	Text    string `xml:",chardata"`
+	Color   string `xml:"color"`
+	Fill    string `xml:"fill"`
+	Outline string `xml:"outline"`
 }
 
 type IconStyle struct {

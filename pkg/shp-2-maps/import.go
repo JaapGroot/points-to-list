@@ -74,21 +74,32 @@ func normalizeKmlPoints(kml *model.Kml, fallbackName string) {
 	if kml == nil {
 		return
 	}
+
 	if kml.Xmlns == "" {
 		kml.Xmlns = "http://www.opengis.net/kml/2.2"
 	}
+
 	if kml.Document.Name == "" {
 		kml.Document.Name = fallbackName
 	}
 
 	for i := range kml.Document.Placemark {
+		if kml.Document.Placemark[i].Point == nil {
+			continue
+		}
+
 		c := strings.TrimSpace(kml.Document.Placemark[i].Point.Coordinates)
 		if c == "" {
 			continue
 		}
 
-		// Sommige KML's hebben whitespace/newlines; en soms alt ontbreekt.
-		parts := strings.Split(c, ",")
+		// Sommige KML's hebben whitespace/newlines; en soms ontbreekt altitude.
+		coordinateParts := strings.Fields(c)
+		if len(coordinateParts) == 0 {
+			continue
+		}
+
+		parts := strings.Split(coordinateParts[0], ",")
 		if len(parts) < 2 {
 			continue
 		}
@@ -96,7 +107,6 @@ func normalizeKmlPoints(kml *model.Kml, fallbackName string) {
 		lon := strings.TrimSpace(parts[0])
 		lat := strings.TrimSpace(parts[1])
 
-		// Validatie: als parse faalt, laat je het staan; anders standaardiseer je het.
 		if _, err1 := strconv.ParseFloat(lon, 64); err1 == nil {
 			if _, err2 := strconv.ParseFloat(lat, 64); err2 == nil {
 				kml.Document.Placemark[i].Point.Coordinates = lon + "," + lat + ",0"

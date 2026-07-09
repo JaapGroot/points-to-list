@@ -1,6 +1,7 @@
 package kmlhelper
 
 import (
+	"app/pkg/geometry"
 	"app/pkg/model"
 	"bytes"
 	"encoding/json"
@@ -103,7 +104,7 @@ func EnsureIconStyle(kml *model.Kml, colour string) (string, error) {
 
 	kml.Document.Style = append(kml.Document.Style, model.Style{
 		ID: c.id,
-		IconStyle: model.IconStyle{
+		IconStyle: &model.IconStyle{
 			Color: c.colourHex,
 			Scale: "1",
 			Icon: model.Icon{
@@ -119,6 +120,31 @@ func EnsureIconStyle(kml *model.Kml, colour string) (string, error) {
 	})
 
 	return c.id, nil
+}
+
+func EnsurePolygonStyle(kml *model.Kml) string {
+	const styleID = "polygon-green"
+
+	for _, s := range kml.Document.Style {
+		if s.ID == styleID {
+			return styleID
+		}
+	}
+
+	kml.Document.Style = append(kml.Document.Style, model.Style{
+		ID: styleID,
+		LineStyle: &model.LineStyle{
+			Color: "ff00ff00",
+			Width: "2",
+		},
+		PolyStyle: &model.PolyStyle{
+			Color:   "7d00ff00",
+			Fill:    "1",
+			Outline: "1",
+		},
+	})
+
+	return styleID
 }
 
 func FindKey(list map[string]string, value string) {
@@ -223,19 +249,35 @@ func RetrieveAddressInformation(kml *model.Kml, styleURL string, startRow int, s
 			MapsData: k,
 		}
 
-		for _, f := range k.ExtendedData.Data {
-			if f.Name == "locatie" {
-				md.Road = f.Value
-				break
+		if md.MapsData.ExtendedData == nil {
+			md.MapsData.ExtendedData = &model.ExtendedData{}
+		}
+
+		if k.ExtendedData != nil {
+			for _, f := range k.ExtendedData.Data {
+				if f.Name == "locatie" {
+					md.Road = f.Value
+					break
+				}
 			}
 		}
 
 		md.Town = ""
 
 		log.Printf("Processing row: %d/%d", i+1, int(total))
-		crd := strings.Split(k.Point.Coordinates, ",")
+		coordinate, ok := geometry.CoordinateFromPlacemark(k)
+		if !ok {
+			log.Printf("Skipping row %d: no usable geometry", i+1)
+			continue
+		}
 
-		loc := retrieveGEOData(crd[1], crd[0])
+		loc := retrieveGEOData(
+			strconv.FormatFloat(coordinate.Lat, 'f', -1, 64),
+			strconv.FormatFloat(coordinate.Lon, 'f', -1, 64),
+		)
+
+		// tijdelijk alleen loggen, nog niet checken op Results
+		log.Printf("Geo result row %d: %+v", i+1, loc)
 
 		md.Town = loc.Address.Town
 		if md.Town == "" {
@@ -252,7 +294,13 @@ func RetrieveAddressInformation(kml *model.Kml, styleURL string, startRow int, s
 
 		md.Road = loc.Address.Road
 		md.HouseNumber = loc.Address.HouseNumber
-		md.MapsData.StyleUrl = "#" + styleURL
+
+		polygonStyleURL := styleURL
+		if md.MapsData.Polygon != nil {
+			polygonStyleURL = EnsurePolygonStyle(kml)
+		}
+
+		md.MapsData.StyleUrl = "#" + polygonStyleURL
 
 		md.MapsData.ExtendedData.Data = append(md.MapsData.ExtendedData.Data,
 			model.SimpleData{Name: "plaats", Value: md.Town},

@@ -17,10 +17,10 @@ func main() {
 	const (
 		outputBase  = "output"
 		maxPerFile  = 2000
-		colour      = kmlhelper.DarkBlue
-		startNumber = 1
+		colour      = kmlhelper.Purple
+		startNumber = 95
 		sorting     = true
-		prefix      = "DO18-"
+		prefix      = ""
 	)
 
 	inputPath, err := kmlhelper.FindSingleFileByExt(".", ".zip", nil)
@@ -40,6 +40,21 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
+
+	pointCount := 0
+	polygonCount := 0
+
+	for _, placemark := range kml.Document.Placemark {
+		if placemark.Point != nil {
+			pointCount++
+		}
+
+		if placemark.Polygon != nil {
+			polygonCount++
+		}
+	}
+
+	log.Printf("Loaded %d points and %d polygons", pointCount, polygonCount)
 
 	styleID, err := kmlhelper.EnsureIconStyle(kml, colour)
 	if err != nil {
