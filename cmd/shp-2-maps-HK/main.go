@@ -20,11 +20,18 @@ func main() {
 		colour     = kmlhelper.Red
 	)
 
-	zipPath, err := kmlhelper.FindSingleFileByExt(".", ".zip", nil)
+	inputPath, err := kmlhelper.FindSingleFileByExt(".", ".zip", nil)
 	if err != nil {
-		log.Fatal(err)
+		// geen zip? probeer kml
+		inputPath, err = kmlhelper.FindSingleFileByExt(".", ".kml", nil)
+		if err != nil {
+			// geen kml? probeer kmz
+			inputPath, err = kmlhelper.FindSingleFileByExt(".", ".kmz", nil)
+			if err != nil {
+				log.Fatal("no .zip (shapefile), .kml or .kmz found")
+			}
+		}
 	}
-
 	inputXLSX, err := kmlhelper.FindSingleFileByExt(".", ".xlsx", map[string]bool{
 		"output.xlsx": true, // exclude only this one
 	})
@@ -32,10 +39,10 @@ func main() {
 		log.Fatal(err)
 	}
 
-	baseName, err := shp2maps.DetectShapefileBaseNameInZip(zipPath)
-	if err != nil {
-		log.Fatal(err)
-	}
+	// baseName, err := shp2maps.DetectShapefileBaseNameInZip(zipPath)
+	// if err != nil {
+	// 	log.Fatal(err)
+	// }
 
 	f, err := excelize.OpenFile(inputXLSX)
 	if err != nil {
@@ -52,10 +59,25 @@ func main() {
 		log.Fatal(err)
 	}
 
-	kml, err := shp2maps.ImportPointsFromZippedShapefile(zipPath, baseName)
+	kml, err := shp2maps.ImportPointsAuto(inputPath)
 	if err != nil {
 		log.Fatal(err)
 	}
+
+	pointCount := 0
+	polygonCount := 0
+
+	for _, placemark := range kml.Document.Placemark {
+		if placemark.Point != nil {
+			pointCount++
+		}
+
+		if placemark.Polygon != nil {
+			polygonCount++
+		}
+	}
+
+	log.Printf("Loaded %d points and %d polygons", pointCount, polygonCount)
 
 	total := float64(len(kml.Document.Placemark))
 

@@ -18,7 +18,7 @@ func main() {
 		outputBase  = "output"
 		maxPerFile  = 2000
 		colour      = kmlhelper.Purple
-		startNumber = 95
+		startNumber = 140
 		sorting     = true
 		prefix      = ""
 	)

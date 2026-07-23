@@ -68,10 +68,15 @@ func ImportPointsFromZippedShapefile(zipPath, baseName string) (*model.Kml, erro
 			model.SimpleData{Name: "RD_Y", Value: fmt.Sprintf("%.3f", pt.Y)},
 		)
 
-		pm := model.Placemark{}
-		pm.Name = fmt.Sprintf("%s #%d", baseName, recNo)
-		pm.Point.Coordinates = fmt.Sprintf("%.8f,%.8f,0", lon, lat)
-		pm.ExtendedData.Data = data
+		pm := model.Placemark{
+			Name: fmt.Sprintf("%s #%d", baseName, recNo),
+			Point: &model.Point{
+				Coordinates: fmt.Sprintf("%.8f,%.8f,0", lon, lat),
+			},
+			ExtendedData: &model.ExtendedData{
+				Data: data,
+			},
+		}
 
 		kml.Document.Placemark = append(kml.Document.Placemark, pm)
 	}
